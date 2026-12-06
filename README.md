@@ -96,7 +96,7 @@ void loop() {
 ```
 
 ## Sketch 3: DAC Output
-
+```cpp
 #include <Arduino.h>
 
 const int DAC_PIN = 25;
@@ -127,5 +127,5 @@ void loop() {
   Serial.println("DAC code: 255");
   delay(10000);
 }
-
+```
 What the code does: It outputs five DAC codes (0, 64, 128, 192, 255) on GPIO25, holding each one for 10 seconds. The 10-second delay gives enough time to read the voltage on a multimeter.

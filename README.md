@@ -97,4 +97,35 @@ void loop() {
 
 ## Sketch 3: DAC Output
 
-This sketch generates five DAC code settings on GPIO
+#include <Arduino.h>
+
+const int DAC_PIN = 25;
+
+void setup() {
+  Serial.begin(115200);
+  dacWrite(DAC_PIN, 0);
+}
+
+void loop() {
+  dacWrite(DAC_PIN, 0);
+  Serial.println("DAC code: 0");
+  delay(10000);
+
+  dacWrite(DAC_PIN, 64);
+  Serial.println("DAC code: 64");
+  delay(10000);
+
+  dacWrite(DAC_PIN, 128);
+  Serial.println("DAC code: 128");
+  delay(10000);
+
+  dacWrite(DAC_PIN, 192);
+  Serial.println("DAC code: 192");
+  delay(10000);
+
+  dacWrite(DAC_PIN, 255);
+  Serial.println("DAC code: 255");
+  delay(10000);
+}
+
+What the code does: It outputs five DAC codes (0, 64, 128, 192, 255) on GPIO25, holding each one for 10 seconds. The 10-second delay gives enough time to read the voltage on a multimeter.

@@ -299,7 +299,7 @@ The main lesson is that PWM and DAC are different types of signals. PWM switches
 
 ### Laboratory 4 Demonstration Video
 
-[Watch my Laboratory 4 demonstration]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HER](https://drive.google.com/drive/folders/1LZj4PyoiBP4j8OMdSjeOu1zl5H3-6Dtz?usp=drive_link)E)
+[Watch my Laboratory 4 demonstration](https://drive.google.com/drive/folders/1LZj4PyoiBP4j8OMdSjeOu1zl5H3-6Dtz?usp=drive_link)E)
 
 ## Submission Checklist
 

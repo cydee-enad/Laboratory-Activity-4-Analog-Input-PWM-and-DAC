@@ -297,6 +297,10 @@ The DAC produced different steady voltages based on the programmed codes. The me
 
 The main lesson is that PWM and DAC are different types of signals. PWM switches a digital output between HIGH and LOW, while DAC produces an actual analog voltage. The activity also demonstrated that ADC readings are not perfectly linear and may saturate near their limits.
 
+### Laboratory 4 Demonstration Video
+
+[Watch my Laboratory 4 demonstration]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HER](https://drive.google.com/drive/folders/1LZj4PyoiBP4j8OMdSjeOu1zl5H3-6Dtz?usp=drive_link)E)
+
 ## Submission Checklist
 
 - [ ] Example 3 source code

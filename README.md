@@ -300,13 +300,3 @@ The main lesson is that PWM and DAC are different types of signals. PWM switches
 ### Laboratory 4 Demonstration Video and Screenshots
 
 [Watch my Laboratory 4 demonstration](https://drive.google.com/drive/folders/1LZj4PyoiBP4j8OMdSjeOu1zl5H3-6Dtz?usp=drive_link))
-
-## Submission Checklist
-
-- [ ] Example 3 source code
-- [ ] Example 4 source code
-- [ ] Example 5 source code
-- [ ] Predicted and observed PWM duty table
-- [ ] Predicted and measured DAC voltage table
-- [ ] Short comparison of predicted and observed results
-- [ ] Screenshots of Serial Monitor and measurement setup
